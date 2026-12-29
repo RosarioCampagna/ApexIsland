@@ -25,7 +25,7 @@ Qui trovi tutto quello che devi fare per installare ApexIsland e configurarlo, u
 
 ## 1. Scegliere che cosa installare
 
-ApexIsland è diviso in cinque moduli. Ognuno funziona anche da solo, e puoi accenderli o spegnerli quando vuoi.
+ApexIsland è diviso in cinque moduli. Ognuno funziona anche da solo, e puoi attivarli o disattivarli quando vuoi.
 
 | Modulo | A che cosa serve | Di che cosa ha bisogno |
 |---|---|---|
@@ -47,7 +47,7 @@ Non sai quali scegliere? Parti da quello che vuoi ottenere:
 | il display da scrivania | **Telemetria** e **Server**, poi il [capitolo 11](#11-display-da-scrivania) |
 
 > [!IMPORTANT]
-> In casa basta un Server. Se ne hai già uno su un altro computer, lascia spento il modulo Server su questo PC.
+> In casa basta un Server. Se ne hai già uno su un altro computer, lascia disattivato il modulo Server su questo PC.
 
 ---
 
@@ -58,7 +58,7 @@ Non sai quali scegliere? Parti da quello che vuoi ottenere:
 1. Scarica [ApexIsland-Setup.exe](https://github.com/RosarioCampagna/ApexIsland/releases/latest/download/ApexIsland-Setup.exe) e aprilo.
 2. Se compare una finestra blu di Windows, seleziona **Ulteriori informazioni**, poi **Esegui comunque**. L’avviso riguarda i programmi scaricati da poche persone.
 3. Scegli i moduli che vuoi su questo PC.
-4. Decidi se ApexIsland può aggiornarsi da solo e ogni quanto deve controllare.
+4. Decidi se ApexIsland può aggiornarsi automaticamente e ogni quanto deve controllare.
 5. Seleziona **Installa**.
 
 <img src="images/setup-modules.png" width="720" alt="L’installatore con i cinque moduli: Notch, Dock, Telefono, Telemetria e Server, ognuno con la sua casella">
@@ -95,21 +95,21 @@ Apri **Impostazioni**, **Notch**. In alto scegli **Tutti gli schermi** oppure un
 
 | Voce | Che cosa cambia |
 |---|---|
-| **Mostra il notch** | Lo accende o lo spegne, anche su un solo monitor |
+| **Mostra il notch** | Lo mostra o lo nasconde, anche su un solo monitor |
 | **Forma** | **Notch**, attaccato al bordo, oppure **Isola**, staccata |
-| **Grandezza** | Dall’85% al 150% |
+| **Dimensioni** | Dall’85% al 150% |
 | **Con un’app a schermo intero** | **Striscia dati**, **Nascondi** o **Resta visibile** |
-| **Attesa prima di aprirsi** | Per quanto tempo il mouse deve restare fermo sul notch |
+| **Ritardo di apertura** | Per quanto tempo il mouse deve restare fermo sul notch |
 
 <img src="images/settings-notch.png" width="720" alt="La pagina Notch delle Impostazioni, con la scelta dello schermo e l’anteprima">
 
 ### Scegliere le schede
 
-Apri **Impostazioni**, **Strumenti**, e spegni quello che non usi. Le schede spente scompaiono dal notch.
+Apri **Impostazioni**, **Strumenti**, e disattiva quello che non usi. Le schede disattivate scompaiono dal notch.
 
 | Voce | A che cosa serve |
 |---|---|
-| **Ripiano dei file** | Trascini un file sul notch e lo riprendi dopo, oppure lo mandi al telefono |
+| **Area file** | Trascini un file sul notch: lo riprendi quando vuoi, oppure lo invii al telefono |
 | **Appunti** | Ritrovi gli ultimi testi, link e immagini copiati |
 | **Avvio rapido** | Apri le tue app, catturi o registri lo schermo |
 | **Browser** | Apri una pagina web sotto il notch |
@@ -120,36 +120,36 @@ Apri **Impostazioni**, **Strumenti**, e spegni quello che non usi. Le schede spe
 
 Apri **Impostazioni**, **Musica e audio**.
 
-1. Tieni acceso **Brano in riproduzione**. Funziona con Spotify, con il browser e con gli altri lettori.
-2. Se vuoi il testo del brano, accendi **Testi sincronizzati**.
+1. Lascia attivo **Brano in riproduzione**. Funziona con Spotify, con il browser e con gli altri lettori.
+2. Se vuoi il testo del brano, attiva **Testi sincronizzati**.
 3. In **Barra del brano** scegli **Semplice**, **Onda** o **Pixel**.
 
-Nella stessa pagina trovi gli avvisi di volume e batteria, il muto del microfono e i controlli rapidi.
+Nella stessa pagina trovi gli avvisi di volume e batteria, il comando per silenziare il microfono e i controlli rapidi.
 
 <img src="images/settings-music.png" width="720" alt="La pagina Musica e audio, con la barra del brano impostata su Onda">
 
 ### Ricevere le notifiche di Windows
 
-Per ora Windows permette ad ApexIsland di leggere le notifiche soltanto se la Modalità sviluppatore è accesa.
+Per ora Windows permette ad ApexIsland di leggere le notifiche soltanto se la Modalità sviluppatore è attiva.
 
-1. Nelle Impostazioni di Windows cerca **Modalità sviluppatore** e accendila.
+1. Nelle Impostazioni di Windows cerca **Modalità sviluppatore** e attivala.
 2. In ApexIsland apri **Impostazioni**, **Notifiche**.
-3. Accendi **Leggi le notifiche di Windows**.
+3. Attiva **Leggi le notifiche di Windows**.
 4. Accanto a **Collegamento** seleziona **Attiva** e conferma la richiesta di Windows.
 5. Seleziona **Riavvia ora**: il notch si riavvia e comincia a riceverle.
 6. In **App importanti** scegli le app di cui vuoi vedere l’icona accanto al notch.
 7. Per controllare, seleziona **Prova**.
 
 > [!NOTE]
-> La Modalità sviluppatore consente anche di installare app che non arrivano dal Microsoft Store. Se preferisci lasciarla spenta, il resto di ApexIsland funziona lo stesso.
+> La Modalità sviluppatore consente anche di installare app che non arrivano dal Microsoft Store. Se preferisci lasciarla disattivata, il resto di ApexIsland funziona lo stesso.
 
 <img src="images/settings-notifications.png" width="720" alt="La pagina Notifiche, con il collegamento a Windows e le app importanti">
 
 ### Aggiungere i widget e il meteo
 
-1. Apri **Impostazioni**, **Widget**, e accendi **Attiva i widget**.
+1. Apri **Impostazioni**, **Widget**, e seleziona **Attiva i widget**.
 2. In **Nel notch** scegli un widget per ognuna delle quattro posizioni.
-3. In **Sul desktop** accendi quelli che vuoi, oppure trascinali sul desktop.
+3. In **Sul desktop** attiva quelli che vuoi, oppure trascinali sul desktop.
 4. In **Città del meteo** scrivi almeno due lettere e scegli la tua città dall’elenco.
 
 <img src="images/settings-widgets.png" width="720" alt="La pagina Widget, con le quattro posizioni nel notch">
@@ -171,7 +171,7 @@ ApexIsland legge un calendario da un indirizzo che finisce con `.ics`. Non può 
 
 Se usi Claude Code, Codex o Antigravity, il notch può avvisarti quando finiscono o fanno una domanda.
 
-1. Apri **Impostazioni**, **Agenti**, e accendi **Mostra gli agenti**.
+1. Apri **Impostazioni**, **Agenti**, e attiva **Mostra gli agenti**.
 2. Scegli quali seguire.
 3. Per Claude Code seleziona **Collega**: così il notch ti avvisa anche quando chiede un permesso.
 
@@ -199,7 +199,7 @@ Per cambiarle apri **Impostazioni**, **Scorciatoie**. Seleziona una combinazione
 4. Se vuoi le stesse app della barra di Windows, seleziona **Importa**. Sostituiscono quelle già nel dock.
 5. Se vuoi usare soltanto il dock, in **Barra di Windows** scegli **Nascosta**.
 
-Quando spegni il dock, la barra di Windows torna al suo posto.
+Quando disattivi il dock, la barra di Windows torna al suo posto.
 
 <img src="images/settings-dock.png" width="720" alt="La pagina Dock, con la scelta dello schermo e della posizione">
 
@@ -236,7 +236,7 @@ Carico e memoria funzionano subito. Per temperature e FPS serve MSI Afterburner,
 
 ### Ricevere un avviso quando il PC scalda
 
-Nella pagina **Giochi** accendi **Incidenti e processi**. Il notch ti avvisa e mostra i programmi più pesanti. Per cambiare le soglie serve la dashboard, nel [capitolo 10](#cambiare-le-soglie-degli-incidenti).
+Nella pagina **Giochi** attiva **Incidenti e processi**. Il notch ti avvisa e mostra i programmi più pesanti. Per cambiare le soglie serve la dashboard, nel [capitolo 10](#cambiare-le-soglie-degli-incidenti).
 
 ---
 
@@ -244,16 +244,16 @@ Nella pagina **Giochi** accendi **Incidenti e processi**. Il notch ti avvisa e m
 
 Scegli questa strada se hai un solo PC, oppure se quel PC resta quasi sempre acceso.
 
-1. Accendi il modulo **Server** durante l’installazione, oppure da **Impostazioni**, **Moduli**.
+1. Attiva il modulo **Server** durante l’installazione, oppure da **Impostazioni**, **Moduli**.
 2. Apri subito la dashboard dallo stesso PC. Il primo browser che entra ne diventa il proprietario, e hai 15 minuti di tempo.
 3. Collega il PC, come spiegato nel [capitolo 8](#8-collegare-un-pc-al-server).
 
 ### Aprire la dashboard da altri dispositivi
 
-All’inizio il Server risponde soltanto al suo PC. Per usarlo da un tablet, da un altro computer o dal display, accendi la rete di casa.
+All’inizio il Server risponde soltanto al suo PC. Per usarlo da un tablet, da un altro computer o dal display, attiva la rete di casa.
 
 1. Nella dashboard apri **Dispositivi**.
-2. Accanto a **Rete di casa** seleziona **Accendi**.
+2. Accanto a **Rete di casa** seleziona **Attiva**.
 3. Conferma nella finestra di Windows, che si chiama «Shell comandi di rete». Qui serve un amministratore.
 4. Copia l’indirizzo che compare e aprilo sull’altro dispositivo.
 5. Sul PC seleziona **Aggiungi un telefono o un browser**.
@@ -273,7 +273,7 @@ Scegli questa strada se hai più PC, oppure un computer sempre acceso.
 curl -fsSL https://get.docker.com | sudo sh
 ```
 
-Hai due modi. Il primo fa tutto da solo e può tenere aggiornato il Server. Il secondo è adatto a Portainer, ai NAS e a chi usa già Docker Compose.
+Hai due modi. Il primo fa tutto automaticamente e può tenere aggiornato il Server. Il secondo è adatto a Portainer, ai NAS e a chi usa già Docker Compose.
 
 ### Modo A: un comando
 
@@ -302,14 +302,14 @@ curl -fsSL https://github.com/RosarioCampagna/ApexIsland/releases/latest/downloa
 | `sudo apexisland-server update` | Cerca una versione nuova e la installa |
 | `sudo apexisland-server reset-owner` | Riapre la prima configurazione per 15 minuti, se nessuno è più amministratore |
 | `sudo apexisland-server remove` | Disinstalla il Server e conserva i dati |
-| `sudo apexisland-server remove --purge` | Disinstalla il Server e cancella i dati per sempre |
+| `sudo apexisland-server remove --purge` | Disinstalla il Server ed elimina i dati per sempre |
 | `sudo apexisland-server help` | Elenca tutti i comandi |
 
 | Opzione di `install` | Che cosa fa |
 |---|---|
 | `--http-port 8080 --https-port 8443` | Usa porte diverse da 80 e 443 |
 | `--address http://192.168.1.20/` | Usa questo indirizzo al posto di quello trovato |
-| `--updates daily`, `weekly` o `monthly` | Si aggiorna da solo, con questa frequenza |
+| `--updates daily`, `weekly` o `monthly` | Si aggiorna automaticamente, con questa frequenza |
 | `--updates notify` | Non si aggiorna, ma te lo dice nella dashboard |
 | `--updates never` | Non controlla mai |
 | `--yes` | Non fa domande |
@@ -371,11 +371,11 @@ Eseguili nella cartella che contiene `compose.yaml`.
 
 | Comando | Che cosa fa |
 |---|---|
-| `docker compose ps` | Mostra se il Server è acceso |
+| `docker compose ps` | Mostra se il Server è in funzione |
 | `docker compose logs -f` | Mostra i messaggi del Server |
 | `docker compose restart server` | Riavvia il Server |
 | `docker compose down` | Lo ferma e conserva i dati |
-| `docker compose down -v` | Lo ferma e **cancella i dati per sempre** |
+| `docker compose down -v` | Lo ferma ed **elimina i dati per sempre** |
 
 ### Aprire il firewall
 
@@ -395,7 +395,7 @@ sudo ufw allow 47321/udp
 Ripeti questi passaggi su ogni PC di cui vuoi vedere i dati.
 
 1. Installa ApexIsland sul PC e scegli il modulo **Telemetria**.
-2. Se il Server è su un altro computer, lascia spento il modulo **Server**. L’installatore cerca quello che hai in casa.
+2. Se il Server è su un altro computer, lascia disattivato il modulo **Server**. L’installatore cerca quello che hai in casa.
 3. Alla fine, accanto a **Collega il PC al Server**, seleziona **Collega**. Si apre la dashboard, e in un angolo dello schermo compare un codice.
 4. Se la dashboard chiede di accedere, usa un browser già abbinato oppure inserisci un codice.
 5. Controlla che nella dashboard ci sia lo stesso codice, poi seleziona **Aggiungi**. Se è diverso, seleziona **Rifiuta**.
@@ -411,20 +411,20 @@ Dopo pochi secondi il PC compare nella pagina **Adesso** della dashboard.
 
 ## 9. Telefono
 
-Serve un telefono con Android 7 o versioni successive, collegato alla stessa rete del PC. Sul PC deve essere acceso il modulo **Telefono**.
+Serve un telefono con Android 7 o versioni successive, collegato alla stessa rete del PC. Sul PC deve essere attivo il modulo **Telefono**.
 
 1. Sul telefono scarica [ApexIsland.apk](https://github.com/RosarioCampagna/ApexIsland/releases/latest/download/ApexIsland.apk) e aprilo.
 2. Android chiede di consentire le installazioni da questa origine: accetta e continua.
-3. Sul PC apri la scheda **Telefono** del notch. Senza notch, fai clic con il tasto destro sull’icona vicino all’orologio e scegli **Telefono, File Shelf e appunti**.
-4. Seleziona **Mostra QR**.
+3. Sul PC apri la scheda **Telefono** del notch. Senza notch, fai clic con il tasto destro sull’icona vicino all’orologio e scegli **Telefono, file e appunti**.
+4. Seleziona **Mostra il codice**.
 5. Se Windows chiede il permesso per la rete, seleziona **Consenti**.
-6. Nell’app tocca **Inquadra il QR** e punta il codice sullo schermo del PC.
+6. Nell’app tocca **Inquadra il codice** e punta la fotocamera sullo schermo del PC.
 
 Se il PC è già collegato a un Server, lo stesso codice abilita anche temperature e incidenti. Per questo conviene [collegare prima il PC](#8-collegare-un-pc-al-server).
 
 <p>
   <img src="images/phone-overview.webp" width="240" alt="La scheda Panoramica dell’app, con FPS, temperature, memoria e rete">
-  <img src="images/phone-deck.webp" width="240" alt="La scheda Deck dell’app: trackpad, brano in ascolto e quattro pulsanti">
+  <img src="images/phone-deck.webp" width="240" alt="La scheda Comandi dell’app: trackpad, brano in ascolto e quattro pulsanti">
 </p>
 
 **Con più PC** inquadra il codice di ognuno, poi passa dall’uno all’altro dall’app.
@@ -444,8 +444,8 @@ Apri **Dispositivi** e scegli che cosa aggiungere. Per un display segui il [capi
 | Livello | Che cosa può fare |
 |---|---|
 | **Amministratore** | Tutto, anche aggiungere, rinominare e rimuovere i dispositivi |
-| **Utente** | Vedere i dati, segnare un incidente come visto, usare **Analizza** e salvare le pagine del display |
-| **Solo presa visione** | Vedere i dati e segnare un incidente come visto |
+| **Utente** | Vedere i dati, segnare un incidente come letto, usare **Analizza** e salvare le pagine del display |
+| **Solo lettura degli incidenti** | Vedere i dati e segnare un incidente come letto |
 
 <img src="images/dashboard-add-device.png" width="480" alt="Il riquadro Aggiungi un dispositivo: un PC, un telefono o un browser, un display">
 
@@ -465,12 +465,12 @@ All’inizio GPU e CPU hanno la soglia a 85 °C, il rientro a 80 °C e la durata
 
 ### Ricevere messaggi su Telegram
 
-Telegram ti avvisa quando un PC smette di rispondere e ti manda il risultato di ogni analisi.
+Telegram ti avvisa quando un PC smette di rispondere e ti invia il risultato di ogni analisi.
 
 1. In Telegram scrivi a [@BotFather](https://t.me/BotFather), crea un bot e copia il token.
-2. Apri la chat con il tuo bot e mandagli un messaggio. Finché non lo fai, non può scriverti.
+2. Apri la chat con il tuo bot e inviagli un messaggio. Finché non lo fai, non può scriverti.
 3. Chiedi a [@userinfobot](https://t.me/userinfobot) il numero della tua chat.
-4. Nella dashboard apri **Impostazioni**, **Telegram**, e accendi **Manda messaggi su Telegram**.
+4. Nella dashboard apri **Impostazioni**, **Telegram**, e attiva **Invia messaggi su Telegram**.
 5. Accanto a **Token del bot** seleziona **Imposta** e incolla il token. In **Chat** scrivi il numero.
 6. Seleziona **Salva**, poi **Invia messaggio di prova**.
 
@@ -478,17 +478,17 @@ Telegram ti avvisa quando un PC smette di rispondere e ti manda il risultato di 
 
 ### Far analizzare gli incidenti
 
-Il Server può mandare il riassunto di un incidente a un servizio di intelligenza artificiale e conservare la risposta. Funziona con ogni servizio compatibile con OpenAI, anche con un modello su un computer di casa, per esempio con llama.cpp.
+Il Server può inviare il riassunto di un incidente a un servizio di intelligenza artificiale e conservare la risposta. Funziona con ogni servizio compatibile con OpenAI, anche con un modello su un computer di casa, per esempio con llama.cpp.
 
 1. Apri **Impostazioni**, **Analisi con IA**.
 2. In **Indirizzo del server** scrivi l’indirizzo del servizio, per esempio `http://192.168.1.20:8080`.
-3. Accanto a **Chiave** seleziona **Imposta** e incolla la chiave del servizio. Se il tuo servizio non la chiede, scrivi una parola qualsiasi: senza chiave l’analisi resta spenta.
+3. Accanto a **Chiave** seleziona **Imposta** e incolla la chiave del servizio. Se il tuo servizio non la chiede, scrivi una parola qualsiasi: senza chiave l’analisi resta disattivata.
 4. In **Modello** scrivi il nome del modello. Se lo lasci vuoto, il Server usa il primo disponibile.
 5. Seleziona **Salva**, poi **Prova l’IA**.
 
 <img src="images/dashboard-ai.png" width="720" alt="La pagina Analisi con IA, con indirizzo, chiave e modello">
 
-Da quel momento, in ogni incidente trovi il pulsante **Analizza**. Se non configuri niente, nessun dato viene mandato.
+Da quel momento, in ogni incidente trovi il pulsante **Analizza**. Se non configuri niente, nessun dato viene inviato.
 
 <img src="images/dashboard-incident.png" width="720" alt="Un incidente nella dashboard, con il grafico, i processi e il pulsante Analizza">
 
@@ -514,7 +514,7 @@ Il file contiene dispositivi, incidenti, pagine dei display e impostazioni. La c
 - uno schermo tattile da 3,5 pollici per Raspberry Pi, 480 × 320, con la scritta «3.5inch RPi Display». Gli schermi di questo tipo si trovano anche con il nome MPI3501
 - un cavo USB che trasmetta anche i dati, perché alcuni servono solo a caricare
 - Chrome o Edge
-- un PC già collegato al Server. Se il Server è su Windows, accendi prima la [rete di casa](#aprire-la-dashboard-da-altri-dispositivi)
+- un PC già collegato al Server. Se il Server è su Windows, attiva prima la [rete di casa](#aprire-la-dashboard-da-altri-dispositivi)
 
 Questa è la combinazione che abbiamo provato. Il programma propone anche altre schede ESP32, che non abbiamo ancora verificato.
 
@@ -552,7 +552,7 @@ I pin hanno gli stessi numeri di quelli del Raspberry Pi, che trovi nello [schem
 7. Nella dashboard apri **Dispositivi** e confronta il codice con quello sul display.
 8. Se sono uguali, seleziona **Accetta**.
 
-L’installazione cancella Wi-Fi e abbinamento. Per aggiornare un display che funziona già, usa la dashboard. Per cambiare solo la rete, ripeti i passi da 1 a 3 e seleziona **Cambia rete Wi-Fi**.
+L’installazione elimina i dati del Wi-Fi e l’abbinamento. Per aggiornare un display che funziona già, usa la dashboard. Per cambiare solo la rete, ripeti i passi da 1 a 3 e seleziona **Cambia rete Wi-Fi**.
 
 ### Cambiare le pagine del display
 
@@ -564,7 +564,7 @@ Nella dashboard apri **Dispositivi**, poi seleziona **Editor del display**.
 
 | Che cosa | Come |
 |---|---|
-| ApexIsland su Windows | **Impostazioni**, **Aggiornamenti**. Accendi **Aggiorna da solo** e scegli ogni quanto controllare. |
+| ApexIsland su Windows | **Impostazioni**, **Aggiornamenti**. Attiva **Aggiornamento automatico** e scegli ogni quanto controllare. |
 | App del telefono | L’app ti propone la versione nuova quando la apri |
 | Server con `install.sh` | Da solo, se l’hai scelto. Altrimenti `sudo apexisland-server update` |
 | Server con Docker Compose | `docker compose pull`, poi `docker compose up -d` |
@@ -576,13 +576,13 @@ Notch, Dock, Telefono, Telemetria e Server su Windows si aggiornano insieme. Se 
 
 ## 13. Disinstallare
 
-**Un solo modulo:** apri **Impostazioni**, **Moduli**, e spegnilo.
+**Un solo modulo:** apri **Impostazioni**, **Moduli**, e disattivalo.
 
 **Tutto ApexIsland:**
 
 1. Nelle Impostazioni di Windows apri l’elenco delle app installate e cerca ApexIsland.
 2. Seleziona **Disinstalla**.
-3. Scegli se conservare le impostazioni e i dati del Server. Se non li conservi, vengono cancellati per sempre.
+3. Scegli se conservare le impostazioni e i dati del Server. Se non li conservi, vengono eliminati per sempre.
 
 La barra di Windows torna al suo posto. I file ricevuti dal telefono restano nella cartella Download.
 
@@ -601,19 +601,19 @@ Controlla che MSI Afterburner e RivaTuner siano aperti. Gli FPS compaiono solo m
 <details>
 <summary><b>La barra di Windows non torna visibile</b></summary>
 
-Apri **Impostazioni**, **Dock**. In fondo alla pagina seleziona **Riporta**.
+Apri **Impostazioni**, **Dock**. In fondo alla pagina seleziona **Ripristina**.
 </details>
 
 <details>
 <summary><b>Non vedo più il notch</b></summary>
 
-Premi <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>N</kbd>. Se non torna, apri **Impostazioni** dall’icona vicino all’orologio, poi **Notch**, e accendi **Mostra il notch**.
+Premi <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>N</kbd>. Se non torna, apri **Impostazioni** dall’icona vicino all’orologio, poi **Notch**, e attiva **Mostra il notch**.
 </details>
 
 <details>
 <summary><b>Il telefono non trova il PC</b></summary>
 
-Controlla che siano sulla stessa rete e che il modulo Telefono sia acceso. Alcune reti per gli ospiti impediscono ai dispositivi di comunicare: usa quella principale.
+Controlla che siano sulla stessa rete e che il modulo Telefono sia attivo. Alcune reti per gli ospiti impediscono ai dispositivi di comunicare: usa quella principale.
 </details>
 
 <details>
@@ -621,7 +621,7 @@ Controlla che siano sulla stessa rete e che il modulo Telefono sia acceso. Alcun
 
 I 15 minuti ripartono quando riavvii il Server, e i dati restano.
 
-- **Windows:** spegni e riaccendi il modulo Server da **Impostazioni**, **Moduli**.
+- **Windows:** disattiva e riattiva il modulo Server da **Impostazioni**, **Moduli**.
 - **Linux con `install.sh`:** `sudo docker restart apexisland`
 - **Docker Compose:** `docker compose restart server`
 </details>
@@ -661,5 +661,5 @@ Tieni premuto il tasto **BOOT** della scheda mentre selezioni **Installa ApexIsl
 <details>
 <summary><b>Il display non si collega al Wi-Fi</b></summary>
 
-Il display vede soltanto le reti a 2,4 GHz. Se il router trasmette solo a 5 GHz, accendi anche l’altra banda.
+Il display vede soltanto le reti a 2,4 GHz. Se il router trasmette solo a 5 GHz, attiva anche l’altra banda.
 </details>

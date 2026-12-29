@@ -107,9 +107,9 @@ Rest the mouse on the notch to widen it. Click it to open it fully.
 |---|---|
 | **Mostra il notch** (Show the notch) | Turns it on or off, also on one monitor only |
 | **Forma** (Shape) | **Notch**, attached to the edge, or **Isola** (Island), detached from it |
-| **Grandezza** (Size) | From 85% to 150% |
+| **Dimensioni** (Size) | From 85% to 150% |
 | **Con un’app a schermo intero** (With a full-screen app) | **Striscia dati** (Data strip), **Nascondi** (Hide), or **Resta visibile** (Stay visible) |
-| **Attesa prima di aprirsi** (Delay before opening) | How long the mouse must rest on the notch |
+| **Ritardo di apertura** (Opening delay) | How long the mouse must rest on the notch |
 
 <img src="images/settings-notch.png" width="720" alt="The Notch settings page, with the screen picker and the preview">
 
@@ -120,7 +120,7 @@ Rest the mouse on the notch to widen it. Click it to open it fully.
 
 | Setting | What it does |
 |---|---|
-| **Ripiano dei file** (File shelf) | Drag a file onto the notch and pick it up later, or send it to your phone |
+| **Area file** (File area) | Drag a file onto the notch and pick it up later, or send it to your phone |
 | **Appunti** (Clipboard) | Find the latest text, links, and images you copied |
 | **Avvio rapido** (Quick launch) | Open your apps, capture or record the screen |
 | **Browser** | Open a web page below the notch |
@@ -278,7 +278,7 @@ Choose this if you have one PC, or if that PC stays on most of the time.
 At first, the Server answers only its own PC. To use a tablet, another computer, or the display, turn on home network access.
 
 1. In the dashboard, open **Dispositivi** (Devices).
-2. Next to **Rete di casa** (Home network), select **Accendi** (Turn on).
+2. Next to **Rete di casa** (Home network), select **Attiva** (Turn on).
 3. Confirm in the Windows prompt, called "Network Command Shell". This step needs an administrator.
 4. Copy the address that appears.
 5. Open that address on the other device.
@@ -451,17 +451,17 @@ You need a phone with Android 7 or later, on the same network as the PC. The **T
 1. On your phone, download [ApexIsland.apk](https://github.com/RosarioCampagna/ApexIsland/releases/latest/download/ApexIsland.apk).
 2. Open the file.
 3. When Android asks, allow installs from this source and continue.
-4. On the PC, open the notch's **Telefono** tab. Without a notch, right-click the icon by the clock. Choose **Telefono, File Shelf e appunti** (Phone, File Shelf, and clipboard).
-5. Select **Mostra QR** (Show QR).
+4. On the PC, open the notch's **Telefono** tab. Without a notch, right-click the icon by the clock. Choose **Telefono, file e appunti** (Phone, files, and clipboard).
+5. Select **Mostra il codice** (Show the code).
 6. If Windows asks for network permission, select **Allow**.
-7. In the app, tap **Inquadra il QR** (Scan the QR).
+7. In the app, tap **Inquadra il codice** (Scan the code).
 8. Point the phone at the code on the PC screen.
 
 If the PC is already connected to a Server, the same code also turns on temperatures and incidents. So [connect the PC first](#8-connect-a-pc-to-the-server).
 
 <p>
   <img src="images/phone-overview.webp" width="240" alt="The app's overview tab, with FPS, temperatures, memory, and network">
-  <img src="images/phone-deck.webp" width="240" alt="The app's Deck tab: trackpad, current song, and four buttons">
+  <img src="images/phone-deck.webp" width="240" alt="The app's Comandi (Controls) tab: trackpad, current song, and four buttons">
 </p>
 
 **With several PCs**, scan the code on each one, then switch between them in the app.
@@ -484,8 +484,8 @@ You can set the access level of each browser or phone:
 | Level | What it can do |
 |---|---|
 | **Amministratore** (Administrator) | Everything, including adding, renaming, and removing devices |
-| **Utente** (User) | See the data, mark an incident as seen, use **Analizza** (Analyze), and save display pages |
-| **Solo presa visione** (Acknowledge only) | See the data and mark an incident as seen |
+| **Utente** (User) | See the data, mark an incident as read, use **Analizza** (Analyze), and save display pages |
+| **Solo lettura degli incidenti** (Incidents, read only) | See the data and mark an incident as read |
 
 <img src="images/dashboard-add-device.png" width="480" alt="The Add a device panel: a PC, a phone or browser, a display">
 
@@ -511,7 +511,7 @@ Telegram warns you when a PC stops responding, and sends you the result of each 
 2. Open the chat with your bot and send it a message. Until you do, it can't write to you.
 3. Ask [@userinfobot](https://t.me/userinfobot) for your chat number.
 4. In the dashboard, open **Impostazioni**, then **Telegram**.
-5. Turn on **Manda messaggi su Telegram** (Send messages on Telegram).
+5. Turn on **Invia messaggi su Telegram** (Send messages on Telegram).
 6. Next to **Token del bot** (Bot token), select **Imposta** (Set).
 7. Paste the token.
 8. In **Chat**, type the number.
@@ -619,7 +619,7 @@ To change only the Wi-Fi network:
 
 | What | How |
 |---|---|
-| ApexIsland on Windows | Open **Impostazioni** (Settings), **Aggiornamenti** (Updates). Turn on **Aggiorna da solo** (Update automatically) and choose how often to check. |
+| ApexIsland on Windows | Open **Impostazioni** (Settings), **Aggiornamenti** (Updates). Turn on **Aggiornamento automatico** (Automatic updates) and choose how often to check. |
 | Phone app | The app offers you the new version when you open it |
 | Server with `install.sh` | On its own, if you chose that. Otherwise `sudo apexisland-server update` |
 | Server with Docker Compose | `docker compose pull`, then `docker compose up -d` |
@@ -658,7 +658,7 @@ Check that MSI Afterburner and RivaTuner are open. FPS show only while a game is
 <summary><b>The Windows taskbar doesn't come back</b></summary>
 
 1. Open **Impostazioni** (Settings), then **Dock**.
-2. At the bottom of the page, select **Riporta** (Bring back).
+2. At the bottom of the page, select **Ripristina** (Restore).
 </details>
 
 <details>
