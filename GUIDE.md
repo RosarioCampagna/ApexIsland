@@ -623,7 +623,7 @@ To change only the Wi-Fi network:
 | Phone app | The app offers you the new version when you open it |
 | Server with `install.sh` | On its own, if you chose that. Otherwise `sudo apexisland-server update` |
 | Server with Docker Compose | `docker compose pull`, then `docker compose up -d` |
-| Display | In the dashboard, open **Dispositivi** (Devices) and select **Aggiorna** (Update) next to the display |
+| Display | In the dashboard, open **Dispositivi** (Devices) and select **Aggiorna** (Update) below the display’s name. Read the question that appears, then confirm with **Aggiorna il display** (Update the display) |
 
 Notch, Dock, Phone, Telemetry, and Server on Windows update together. If the new version doesn't start, ApexIsland restores the previous one.
 

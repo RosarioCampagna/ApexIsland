@@ -568,7 +568,7 @@ Nella dashboard apri **Dispositivi**, poi seleziona **Editor del display**.
 | App del telefono | L’app ti propone la versione nuova quando la apri |
 | Server con `install.sh` | Da solo, se l’hai scelto. Altrimenti `sudo apexisland-server update` |
 | Server con Docker Compose | `docker compose pull`, poi `docker compose up -d` |
-| Display | Nella dashboard apri **Dispositivi** e seleziona **Aggiorna** accanto al display |
+| Display | Nella dashboard apri **Dispositivi** e seleziona **Aggiorna** sotto il nome del display. Leggi la domanda che compare e conferma con **Aggiorna il display** |
 
 Notch, Dock, Telefono, Telemetria e Server su Windows si aggiornano insieme. Se la versione nuova non parte, ApexIsland rimette quella di prima.
 
