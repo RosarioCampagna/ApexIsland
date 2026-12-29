@@ -511,17 +511,23 @@ Il file contiene dispositivi, incidenti, pagine dei display e impostazioni. La c
 ### Che cosa serve
 
 - una scheda ESP32-C3 DevKit
-- un «RPi Display» da 3,5 pollici, 480 × 320
+- uno schermo tattile da 3,5 pollici per Raspberry Pi, 480 × 320, con la scritta «3.5inch RPi Display». Gli schermi di questo tipo si trovano anche con il nome MPI3501
 - un cavo USB che trasmetta anche i dati, perché alcuni servono solo a caricare
 - Chrome o Edge
 - un PC già collegato al Server. Se il Server è su Windows, accendi prima la [rete di casa](#aprire-la-dashboard-da-altri-dispositivi)
 
 Questa è la combinazione che abbiamo provato. Il programma propone anche altre schede ESP32, che non abbiamo ancora verificato.
 
+Prima di comprare lo schermo, controlla che il suo controller sia un ILI9486 e che quello del tocco sia un XPT2046. Altri modelli hanno lo stesso connettore ma un controller diverso, e potrebbero non funzionare.
+
 ### Collegare i fili
 
+Questo schermo nasce per infilarsi sopra un Raspberry Pi, che qui non serve: con i fili colleghi il suo connettore da 26 pin alla scheda ESP32.
+
+I pin hanno gli stessi numeri di quelli del Raspberry Pi, che trovi nello [schema dei pin del Raspberry Pi](https://pinout.xyz/). Se guardi il connettore dal lato dei fori, lo schema è a specchio.
+
 > [!WARNING]
-> Lo schermo funziona a 5 V, ma i segnali sono a 3,3 V. Non portare mai 5 V su un pin dei dati. Collega i fili con il cavo USB staccato.
+> Lo schermo funziona a 5 V, ma i segnali sono a 3,3 V. Non portare mai 5 V su un pin dei dati. Lascia liberi i pin che non sono nella tabella. Collega i fili con il cavo USB staccato.
 
 | Pin del display | Segnale | Pin della scheda |
 |---|---|---|

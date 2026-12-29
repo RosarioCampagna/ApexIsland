@@ -558,17 +558,23 @@ The file holds devices, incidents, display pages, and settings. The AI key and t
 ### What you need
 
 - an ESP32-C3 DevKit board
-- a 3.5-inch "RPi Display", 480 × 320
+- a 3.5-inch touchscreen for Raspberry Pi, 480 × 320, marked "3.5inch RPi Display". Screens of this type are also sold as MPI3501
 - a USB cable that carries data, because some only charge
 - Chrome or Edge
 - a PC already connected to the Server. If the Server is on Windows, first turn on [home network access](#open-the-dashboard-from-other-devices)
 
 This is the combination we tested. The program also offers other ESP32 boards, which we haven't verified yet.
 
+Before you buy the screen, check that its controller is an ILI9486 and its touch controller an XPT2046. Other models have the same connector but a different controller, so they might not work.
+
 ### Wire it up
 
+This screen is made to plug onto a Raspberry Pi, but you don't need one here: wires connect its 26-pin connector to the ESP32 board.
+
+The pins have the same numbers as on a Raspberry Pi, shown in the [Raspberry Pi pin diagram](https://pinout.xyz/). If you look at the connector from the side with the holes, the diagram is mirrored.
+
 > [!WARNING]
-> The screen runs on 5 V, but its signals are 3.3 V. Never put 5 V on a data pin. Connect the wires with the USB cable unplugged.
+> The screen runs on 5 V, but its signals are 3.3 V. Never put 5 V on a data pin. Leave the pins that aren't in the table unconnected. Connect the wires with the USB cable unplugged.
 
 | Display pin | Signal | Board pin |
 |---|---|---|
