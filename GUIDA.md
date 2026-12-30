@@ -17,15 +17,16 @@ Qui trovi tutto quello che devi fare per installare ApexIsland e configurarlo, u
 9. [Telefono](#9-telefono)
 10. [Configurare la dashboard](#10-configurare-la-dashboard)
 11. [Display da scrivania](#11-display-da-scrivania)
-12. [Aggiornare](#12-aggiornare)
-13. [Disinstallare](#13-disinstallare)
-14. [Risolvere i problemi](#14-risolvere-i-problemi)
+12. [Sfondi animati](#12-sfondi-animati)
+13. [Aggiornare](#13-aggiornare)
+14. [Disinstallare](#14-disinstallare)
+15. [Risolvere i problemi](#15-risolvere-i-problemi)
 
 ---
 
 ## 1. Scegliere che cosa installare
 
-ApexIsland è diviso in cinque moduli. Ognuno funziona anche da solo, e puoi attivarli o disattivarli quando vuoi.
+L’installatore propone cinque moduli. Ognuno funziona anche da solo, e puoi attivarli o disattivarli quando vuoi.
 
 | Modulo | A che cosa serve | Di che cosa ha bisogno |
 |---|---|---|
@@ -34,6 +35,8 @@ ApexIsland è diviso in cinque moduli. Ognuno funziona anche da solo, e puoi att
 | **Telefono** | Il telefono diventa trackpad e tastiera, e scambia file e testi con il PC | un telefono con Android 7 o versioni successive |
 | **Telemetria** | Legge temperature, carico e FPS, e avvisa se salgono troppo | MSI Afterburner per temperature e FPS |
 | **Server** | Conserva lo storico e apre la dashboard nel browser | un solo Server per tutta la casa |
+
+Un sesto modulo, **Sfondi**, mostra video e pagine web dietro le icone del desktop. Lo attivi dalle Impostazioni: leggi il [capitolo 12](#12-sfondi-animati).
 
 Non sai quali scegliere? Parti da quello che vuoi ottenere:
 
@@ -560,7 +563,43 @@ Nella dashboard apri **Dispositivi**, poi seleziona **Editor del display**.
 
 ---
 
-## 12. Aggiornare
+## 12. Sfondi animati
+
+Il modulo **Sfondi** mostra un video o una pagina web dietro le icone del desktop. All’inizio è disattivato.
+
+1. Apri **Impostazioni**, **Moduli**, e attiva **Sfondi**.
+2. Apri la pagina **Sfondi**.
+3. Se hai più schermi, in **Disposizione** scegli **Uno per schermo**, **Uguale su tutti** o **Esteso**.
+4. Seleziona **Scegli** e indica un video, oppure una pagina web salvata sul PC.
+
+<img src="images/settings-wallpaper.png" width="720" alt="La pagina Sfondi, con l’anteprima di due schermi, la disposizione e un video per ciascuno">
+
+La riproduzione è sempre senza audio, e nelle pagine web il mouse non ha effetto.
+
+> [!NOTE]
+> Una pagina web può collegarsi a internet. Usa soltanto quelle di cui ti fidi.
+
+### Ridurre i consumi
+
+Uno sfondo coperto dalle finestre si ferma sempre. Queste opzioni sono già attive:
+
+| Opzione | A che cosa serve |
+|---|---|
+| **Video alla risoluzione dello schermo** | Se un video è più grande dello schermo, ne viene creata una copia della misura giusta. L’originale non cambia |
+| **Pausa con un’app a schermo intero** | Durante un gioco o un film si fermano gli sfondi di tutti gli schermi |
+| **Pausa a batteria** | Compare sui portatili. Lo sfondo riprende quando colleghi l’alimentatore |
+
+### Passare da Lively Wallpaper
+
+I due programmi non possono mostrare lo sfondo insieme. Finché Lively Wallpaper è aperto, gli sfondi di ApexIsland restano disattivati.
+
+1. Nella pagina **Sfondi** seleziona **Importa**. In Lively Wallpaper non cambia niente.
+2. Chiudi Lively Wallpaper. Gli sfondi di ApexIsland si attivano da soli.
+3. Se Lively Wallpaper si apre insieme a Windows, disattiva quell’opzione nelle sue impostazioni.
+
+---
+
+## 13. Aggiornare
 
 | Che cosa | Come |
 |---|---|
@@ -570,11 +609,11 @@ Nella dashboard apri **Dispositivi**, poi seleziona **Editor del display**.
 | Server con Docker Compose | `docker compose pull`, poi `docker compose up -d` |
 | Display | Nella dashboard apri **Dispositivi** e seleziona **Aggiorna** sotto il nome del display. Leggi la domanda che compare e conferma con **Aggiorna il display** |
 
-Notch, Dock, Telefono, Telemetria e Server su Windows si aggiornano insieme. Se la versione nuova non parte, ApexIsland rimette quella di prima.
+Tutti i moduli su Windows si aggiornano insieme. Se la versione nuova non parte, ApexIsland rimette quella di prima.
 
 ---
 
-## 13. Disinstallare
+## 14. Disinstallare
 
 **Un solo modulo:** apri **Impostazioni**, **Moduli**, e disattivalo.
 
@@ -590,7 +629,7 @@ La barra di Windows torna al suo posto. I file ricevuti dal telefono restano nel
 
 ---
 
-## 14. Risolvere i problemi
+## 15. Risolvere i problemi
 
 <details>
 <summary><b>Temperature e FPS non compaiono</b></summary>

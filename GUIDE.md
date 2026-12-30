@@ -20,15 +20,16 @@ This guide shows how to install ApexIsland and set it up, one module at a time. 
 9. [Phone](#9-phone)
 10. [Set up the dashboard](#10-set-up-the-dashboard)
 11. [Desk display](#11-desk-display)
-12. [Update](#12-update)
-13. [Uninstall](#13-uninstall)
-14. [Troubleshooting](#14-troubleshooting)
+12. [Live wallpapers](#12-live-wallpapers)
+13. [Update](#13-update)
+14. [Uninstall](#14-uninstall)
+15. [Troubleshooting](#15-troubleshooting)
 
 ---
 
 ## 1. Choose what to install
 
-ApexIsland has five modules. Each one also works on its own, and you can turn them on or off at any time.
+The installer offers five modules. Each one also works on its own, and you can turn them on or off at any time.
 
 | Module | What it does | What it needs |
 |---|---|---|
@@ -37,6 +38,8 @@ ApexIsland has five modules. Each one also works on its own, and you can turn th
 | **Telefono** (Phone) | Your phone becomes a trackpad and keyboard, and swaps files and text with the PC | a phone with Android 7 or later |
 | **Telemetria** (Telemetry) | Reads temperatures, load, and FPS, and warns you if they get too high | MSI Afterburner for temperatures and FPS |
 | **Server** | Keeps the history and serves the dashboard to your browser | one Server for the whole home |
+
+A sixth module, **Sfondi** (Wallpapers), plays videos and web pages behind your desktop icons. You turn it on in Settings: see [chapter 12](#12-live-wallpapers).
 
 Not sure which to pick? Start from what you want to do:
 
@@ -615,7 +618,43 @@ To change only the Wi-Fi network:
 
 ---
 
-## 12. Update
+## 12. Live wallpapers
+
+The **Sfondi** (Wallpapers) module plays a video or a web page behind your desktop icons. It starts turned off.
+
+1. Open **Impostazioni** (Settings), then **Moduli** (Modules), and turn on **Sfondi**.
+2. Open the **Sfondi** page.
+3. If you have more than one screen, set **Disposizione** (Layout) to **Uno per schermo** (One per screen), **Uguale su tutti** (Same on all), or **Esteso** (Stretched).
+4. Select **Scegli** (Choose), then pick a video or a web page saved on your PC.
+
+<img src="images/settings-wallpaper.png" width="720" alt="The Sfondi page, with a preview of two screens, the layout, and a video for each screen">
+
+Wallpapers never play sound, and web pages don't react to the mouse.
+
+> [!NOTE]
+> A web page can connect to the internet. Use only pages you trust.
+
+### Use less power
+
+A wallpaper covered by your windows always pauses. These options are already on:
+
+| Option | What it does |
+|---|---|
+| **Video alla risoluzione dello schermo** (Video at screen resolution) | If a video is larger than your screen, ApexIsland makes a copy at the right size. The original doesn't change |
+| **Pausa con un’app a schermo intero** (Pause with a full-screen app) | During a game or a film, the wallpapers pause on every screen |
+| **Pausa a batteria** (Pause on battery) | Appears on laptops. The wallpaper resumes when you plug in the charger |
+
+### Switch from Lively Wallpaper
+
+The two programs can't show a wallpaper at the same time. While Lively Wallpaper is open, ApexIsland's wallpapers stay off.
+
+1. On the **Sfondi** page, select **Importa** (Import). Nothing changes in Lively Wallpaper.
+2. Close Lively Wallpaper. ApexIsland's wallpapers start on their own.
+3. If Lively Wallpaper opens with Windows, turn that option off in its settings.
+
+---
+
+## 13. Update
 
 | What | How |
 |---|---|
@@ -625,11 +664,11 @@ To change only the Wi-Fi network:
 | Server with Docker Compose | `docker compose pull`, then `docker compose up -d` |
 | Display | In the dashboard, open **Dispositivi** (Devices) and select **Aggiorna** (Update) below the display’s name. Read the question that appears, then confirm with **Aggiorna il display** (Update the display) |
 
-Notch, Dock, Phone, Telemetry, and Server on Windows update together. If the new version doesn't start, ApexIsland restores the previous one.
+All modules on Windows update together. If the new version doesn't start, ApexIsland restores the previous one.
 
 ---
 
-## 13. Uninstall
+## 14. Uninstall
 
 **One module only:** open **Impostazioni** (Settings), **Moduli** (Modules), and turn it off.
 
@@ -646,7 +685,7 @@ The Windows taskbar comes back. Files received from your phone stay in the Downl
 
 ---
 
-## 14. Troubleshooting
+## 15. Troubleshooting
 
 <details>
 <summary><b>Temperatures and FPS don't show</b></summary>
