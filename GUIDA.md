@@ -84,6 +84,28 @@ Alla fine ApexIsland elenca le cose che puoi fare soltanto tu. Se chiudi la fine
 
 Fai clic con il tasto destro sull’icona di ApexIsland vicino all’orologio, poi scegli **Impostazioni**. Le modifiche si applicano subito. In alto a sinistra puoi cercare una voce per nome.
 
+### Cambiare tema
+
+Un tema cambia l’aspetto di tutta l’app: notch, dock, widget, finestre e avvisi. Ce ne sono due: **ApexIsland**, quello iniziale, e **Cyberpunk**.
+
+1. Apri **Impostazioni**, **Tema**.
+2. Seleziona un tema per vederlo da vicino. Quello in uso non cambia.
+3. Per confrontarli, scegli **Adesso** oppure **Con Cyberpunk** in alto.
+4. Se ti piace, seleziona **Usa questo tema**. Non serve riavviare.
+
+Per tornare indietro seleziona **Annulla modifica**, oppure apri il tema di prima e seleziona **Usa questo tema**.
+
+<img src="images/settings-theme.png" width="720" alt="La pagina Tema delle Impostazioni, con un’anteprima per ogni tema">
+
+Il tema ApexIsland ha due opzioni in più. Le trovi aprendolo:
+
+| Voce | Che cosa cambia |
+|---|---|
+| **Colore di accento** | Pulsanti, interruttori e numeri delle notifiche: **Blu**, **Indaco**, **Ambra** o **Mono** |
+| **Materiale** | Lo sfondo di notch, dock e finestre: **Ossidiana**, **Grafite**, **Acrilico** o **Vetro liquido** |
+
+Con Cyberpunk il notch si apre con un lampo al neon. Il lampo non compare in Desktop remoto, sopra un gioco a schermo intero o se riduci le animazioni.
+
 ---
 
 ## 3. Notch
@@ -216,6 +238,21 @@ Quando disattivi il dock, la barra di Windows torna al suo posto.
 | regolare il volume | Ruota la rotellina del mouse sopra l’altoparlante |
 | richiamare il dock nascosto | Porta il mouse sul suo bordo dello schermo |
 
+### Animare le app che apri e chiudi
+
+Il dock mostra anche le app aperte che non hai fissato. Con un’animazione è più facile accorgersi di quando una compare o sparisce. All’inizio è disattivata.
+
+1. Apri **Impostazioni**, **Dock**, e scorri fino a **Contenuto**.
+2. In **Animazione delle app** scegli come si muove l’icona.
+
+| Scelta | Che cosa vedi |
+|---|---|
+| **Nessuna** | L’icona compare e sparisce subito |
+| **Dal bordo** | L’icona entra dal bordo dello schermo ed esce dalla stessa parte |
+| **Sul posto** | L’icona cresce dove si trova, e si rimpicciolisce quando chiudi l’app |
+
+Le app fissate restano sempre nel dock, quindi non si muovono. Se **Riduci le animazioni** è attivo, vale **Nessuna**.
+
 ---
 
 ## 5. Telemetria: temperature, carico e FPS
@@ -234,6 +271,8 @@ Carico e memoria funzionano subito. Per temperature e FPS serve MSI Afterburner,
 2. Apri **Impostazioni**, **Giochi**, e scegli lo **Stile**.
 3. In **Dati visibili** scegli tra orologio, FPS, GPU, CPU, RAM e rete.
 4. Per GPU e CPU scegli **Temperatura**, **Utilizzo** o entrambi.
+
+**Se usi G-Sync** e il gioco è in finestra senza bordi, al passaggio 1 scegli **Nascondi**. La striscia dati è una finestra sopra il gioco, e con le schede NVIDIA può impedire a G-Sync di seguire gli FPS.
 
 <img src="images/settings-games.png" width="720" alt="La pagina Giochi, con lo stile della striscia e i dati visibili">
 
@@ -570,9 +609,11 @@ Il modulo **Sfondi** mostra un video o una pagina web dietro le icone del deskto
 1. Apri **Impostazioni**, **Moduli**, e attiva **Sfondi**.
 2. Apri la pagina **Sfondi**.
 3. Se hai più schermi, in **Disposizione** scegli **Uno per schermo**, **Uguale su tutti** o **Esteso**.
-4. Seleziona **Scegli** e indica un video, oppure una pagina web salvata sul PC.
+4. Nell’anteprima seleziona uno schermo e indica un video, una pagina web salvata sul PC o lo zip di uno sfondo. Per cambiare lo sfondo, seleziona di nuovo lo schermo. Per rimuoverlo, usa il cestino.
 
-<img src="images/settings-wallpaper.png" width="720" alt="La pagina Sfondi, con l’anteprima di due schermi, la disposizione e un video per ciascuno">
+<img src="images/settings-wallpaper.png" width="720" alt="La pagina Sfondi: due schermi da selezionare, ognuno con il suo video, e la disposizione">
+
+Se hai scaricato uno sfondo in uno zip, non serve estrarlo. ApexIsland ne conserva il contenuto, quindi dopo averlo scelto puoi eliminare lo zip.
 
 La riproduzione è sempre senza audio, e nelle pagine web il mouse non ha effetto.
 
@@ -610,6 +651,8 @@ I due programmi non possono mostrare lo sfondo insieme. Finché Lively Wallpaper
 | Display | Nella dashboard apri **Dispositivi** e seleziona **Aggiorna** sotto il nome del display. Leggi la domanda che compare e conferma con **Aggiorna il display** |
 
 Tutti i moduli su Windows si aggiornano insieme. Se la versione nuova non parte, ApexIsland rimette quella di prima.
+
+Il Server su Linux e Docker ha un numero di versione suo e si aggiorna solo quando cambia, quindi può essere diverso da quello di ApexIsland su Windows.
 
 ---
 

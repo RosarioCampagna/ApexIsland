@@ -92,6 +92,28 @@ At the end, ApexIsland lists the things only you can do. If you close the window
 
 Changes apply right away. You can search for a setting by name at the top left.
 
+### Change the theme
+
+A theme changes the look of the whole app: notch, dock, widgets, windows, and notices. There are two: **ApexIsland**, the one you start with, and **Cyberpunk**.
+
+1. Open **Impostazioni** (Settings), then **Tema** (Theme).
+2. Select a theme to see it up close. The one in use doesn't change.
+3. To compare them, choose **Adesso** (Now) or **Con Cyberpunk** (With Cyberpunk) at the top.
+4. If you like it, select **Usa questo tema** (Use this theme). You don't need to restart.
+
+To go back, select **Annulla modifica** (Undo change), or open your old theme and select **Usa questo tema**.
+
+<img src="images/settings-theme.png" width="720" alt="The Theme page in Settings, with a preview of each theme">
+
+The ApexIsland theme has two more options. Open it to find them:
+
+| Setting | What it changes |
+|---|---|
+| **Colore di accento** (Accent color) | Buttons, switches, and notification counts: **Blu** (Blue), **Indaco** (Indigo), **Ambra** (Amber), or **Mono** |
+| **Materiale** (Material) | The background of the notch, dock, and windows: **Ossidiana** (Obsidian), **Grafite** (Graphite), **Acrilico** (Acrylic), or **Vetro liquido** (Liquid glass) |
+
+With Cyberpunk, the notch opens with a neon flash. You won't see it in Remote Desktop, over a full-screen game, or with reduced animations.
+
 ---
 
 ## 3. Notch
@@ -236,6 +258,22 @@ When you turn off the dock, the Windows taskbar comes back.
 | change the volume | Turn the mouse wheel over the speaker |
 | bring back a hidden dock | Move the mouse to the screen edge where the dock sits |
 
+### Animate the apps you open and close
+
+The dock also shows open apps that you haven't pinned. An animation makes it easier to notice when one appears or goes away. It starts turned off.
+
+1. Open **Impostazioni**, then **Dock**.
+2. Scroll down to **Contenuto** (Content).
+3. In **Animazione delle app** (App animation), choose how the icon moves.
+
+| Choice | What you see |
+|---|---|
+| **Nessuna** (None) | The icon appears and disappears at once |
+| **Dal bordo** (From the edge) | The icon comes in from the edge of the screen and leaves the same way |
+| **Sul posto** (In place) | The icon grows where it is, and shrinks when you close the app |
+
+Pinned apps always stay in the dock, so they don't move. If **Riduci le animazioni** (Reduce animations) is on, icons change at once.
+
 ---
 
 ## 5. Telemetry: temperatures, load, and FPS
@@ -257,6 +295,8 @@ Load and memory work right away. Temperatures and FPS need MSI Afterburner, a fr
 4. Choose the **Stile** (Style).
 5. In **Dati visibili** (Visible data), pick from **Orologio** (Clock), FPS, GPU, CPU, RAM, and **Rete** (Network).
 6. For GPU and CPU, choose **Temperatura** (Temperature), **Utilizzo** (Usage), or both.
+
+**If you use G-Sync** and play in borderless windowed mode, choose **Nascondi** (Hide) in step 2. The data strip is a window over the game, and on NVIDIA cards that can stop G-Sync from following your FPS.
 
 <img src="images/settings-games.png" width="720" alt="The Games page, with the strip style and the visible data">
 
@@ -625,9 +665,11 @@ The **Sfondi** (Wallpapers) module plays a video or a web page behind your deskt
 1. Open **Impostazioni** (Settings), then **Moduli** (Modules), and turn on **Sfondi**.
 2. Open the **Sfondi** page.
 3. If you have more than one screen, set **Disposizione** (Layout) to **Uno per schermo** (One per screen), **Uguale su tutti** (Same on all), or **Esteso** (Stretched).
-4. Select **Scegli** (Choose), then pick a video or a web page saved on your PC.
+4. In the preview, select a screen, then pick a video, a web page saved on your PC, or a wallpaper zip. To change the wallpaper, select the screen again. To remove it, use the trash button.
 
-<img src="images/settings-wallpaper.png" width="720" alt="The Sfondi page, with a preview of two screens, the layout, and a video for each screen">
+<img src="images/settings-wallpaper.png" width="720" alt="The Sfondi page: two screens to select, each with its own video, and the layout">
+
+If you downloaded a wallpaper as a zip, you don't need to extract it. ApexIsland keeps its contents, so you can delete the zip once you've picked it.
 
 Wallpapers never play sound, and web pages don't react to the mouse.
 
@@ -665,6 +707,8 @@ The two programs can't show a wallpaper at the same time. While Lively Wallpaper
 | Display | In the dashboard, open **Dispositivi** (Devices) and select **Aggiorna** (Update) below the display’s name. Read the question that appears, then confirm with **Aggiorna il display** (Update the display) |
 
 All modules on Windows update together. If the new version doesn't start, ApexIsland restores the previous one.
+
+The Server on Linux and Docker has its own version number. It updates only when the Server itself changes, so the number may differ from the one you see in Windows.
 
 ---
 
